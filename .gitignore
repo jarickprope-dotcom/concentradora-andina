@@ -1,0 +1,21 @@
+# AutoCAD temporary / backup files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.ac$
+plot.log
+*.err
+
+# Excel lock files
+~$*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
